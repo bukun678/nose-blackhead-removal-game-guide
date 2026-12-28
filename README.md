@@ -10,7 +10,7 @@ A factual, live-checked 2026 player guide comparing free browser-playable **Nose
 
 | Game | Origin / Type | Price & Login | Visual Style | Best For |
 | --- | --- | --- | --- | --- |
-| [**Nose Blackhead Removal Game (`blackheadgame.app`)**](https://blackheadgame.app/) | Independent browser edition (our site) | 100% free · No login · 12 unlocked levels | Soft editorial skincare (zero gross-out) | Calm untimed ASMR, 4 precision tools, Mina & Santa chapters, Daily Nose, Golden Plug Dare |
+| [**Nose Blackhead Removal Game (`blackheadgame.app`)**](https://blackheadgame.app/) | Independent browser edition (our site) | 100% free · No login · 48 unlocked levels (4 chapters) + Endless Spa | Soft editorial skincare (zero gross-out) | Calm untimed ASMR, 4 precision tools, Mina (24) & Santa (24) levels, Endless Spa (Lv. 25+), Daily Nose, Golden Plug Dare |
 | [**Nose Blackhead Removal / 鼻の角栓除去 (`oichikonnyaku.com/hanakakusen/`)**](https://oichikonnyaku.com/hanakakusen/) | **Original viral Japanese indie release** (by Oichi Konnyaku / 大市こんにゃく) | Free in browser · No download | Classic viral 3D macro pore simulation | Playing the authentic Japanese creator's original release |
 | [**PopBlackheads (`popblackheads.com`)**](https://popblackheads.com/) | Independent 3D browser edition | Free in browser · No download | 3D macro nose close-up | High-density 3D clearing (up to 460 pores) |
 | [**Nose Blackhead Removal 3D (`noseblackhead3d.com`)**](https://noseblackhead3d.com/) | Independent clay 3D browser edition | Free in browser · No download | Pastel clay 3D (360° rotatable) | Rotatable 3D angle + Zen mode or 60-second timer |
@@ -23,7 +23,7 @@ A factual, live-checked 2026 player guide comparing free browser-playable **Nose
 Many TikTok, YouTube Shorts, and Reels clips come from the Japanese indie browser game **Nose Blackhead Removal** (*Hana no Kakusen Jokyo* / 鼻の角栓除去) created by **Oichi Konnyaku (大市こんにゃく)** at [https://oichikonnyaku.com/hanakakusen/](https://oichikonnyaku.com/hanakakusen/).
 
 - **Want the authentic viral Japanese original?** Visit [oichikonnyaku.com/hanakakusen/](https://oichikonnyaku.com/hanakakusen/) directly.
-- **Want a calm, zero-gross-out editorial browser spa?** Play [blackheadgame.app](https://blackheadgame.app/) — built from scratch with **12 free unlocked levels** (Mina's 6-level journey + Santa's 6-level Holiday Special), **4 precision tools** (Warm Towel steam widening the green zone by up to +44%, hold-to-green Loop Extractor, slow tension-gauge Precision Tweezers, and Charcoal Pore Strip finale), Daily Nose leaderboard, 9:16 Share Card, and shareable Golden Plug Dare links.
+- **Want a calm, zero-gross-out editorial browser spa?** Play [blackheadgame.app](https://blackheadgame.app/) — built from scratch with **48 free unlocked levels across 4 chapters** (24 Mina + 24 Santa: Classic Spa, Sealed Pores, Sensitive & Curved Roots, and Rule Flip — Pure Pull & Strip Feast) plus deterministic **Endless Spa (Lv. 25+)**, **4 precision tools** (Warm Towel steam widening the green zone by up to +44%, hold-to-green Loop Extractor, slow tension-gauge Precision Tweezers, and Charcoal Pore Strip finale), Daily Nose leaderboard, 9:16 Share Card, and shareable Golden Plug Dare links (`/dare?r=...`).
 - **Note on domain names:** `blackheadgame.app` is completely independent and is **not affiliated** with `blackheadgame.com` (Nozpop).
 
 Full factual comparison: [Original Nose Blackhead Removal Game: Version Guide (2026)](https://blackheadgame.app/original-nose-blackhead-removal-game)
